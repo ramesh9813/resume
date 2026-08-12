@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Carter — Aesthetic Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Pure CSS State Inputs (No JavaScript) -->
+  <input type="checkbox" id="theme-switch" class="state-input" />
+  <input type="radio" name="page-select" id="p1" class="state-input page-radio" checked />
+  <input type="radio" name="page-select" id="p2" class="state-input page-radio" />
+  <input type="radio" name="page-select" id="p3" class="state-input page-radio" />
+  <input type="radio" name="page-select" id="p4" class="state-input page-radio" />
+  <input type="radio" name="page-select" id="p-all" class="state-input page-radio" />
+
+  <!-- Background Pure CSS Shapes -->
+  <div class="shape-bg shape-circle" aria-hidden="true"></div>
+  <div class="shape-bg shape-diamond" aria-hidden="true"></div>
+  <div class="shape-bg shape-triangle" aria-hidden="true"></div>
+
+  <div class="resume-wrapper">
+
+    <!-- Header Semantic Element -->
+    <header class="resume-header flex flex-between">
+      <div class="header-profile flex">
+        <!-- CSS Avatar with Geometric Hexagon Badge -->
+        <div class="avatar-box flex flex-center">
+          <span class="avatar-initials">AC</span>
+          <span class="shape-status-dot" title="Available for hire"></span>
+        </div>
+        <div class="header-info">
+          <div class="flex header-title-row">
+            <h1 class="candidate-name">Alex Carter</h1>
+            <span class="shape-badge-hex">PRO</span>
+          </div>
+          <p class="candidate-role">Senior Frontend & UI Engineer</p>
+          <p class="candidate-meta">San Francisco, CA &bull; alex.carter@dev.io &bull; +1 (555) 234-5678</p>
+        </div>
+      </div>
+
+      <div class="header-actions flex">
+        <!-- Pure CSS Theme Toggle Label -->
+        <label for="theme-switch" class="btn btn-icon theme-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">
+          <span class="theme-icon-light">☀️</span>
+          <span class="theme-icon-dark">🌙</span>
+        </label>
+        
+        <!-- Pure CSS All-Pages Toggle Labels -->
+        <label for="p-all" class="btn btn-outline show-all-label">
+          <span class="shape-diamond-sm"></span> View All
+        </label>
+        <label for="p1" class="btn btn-primary show-paginated-label">
+          <span class="shape-diamond-sm"></span> Paginated
+        </label>
+      </div>
+    </header>
+
+    <!-- Main Container for Resume Pages -->
+    <main class="resume-main">
+
+      <!-- PAGE 1: Profile & Technical Skills -->
+      <section class="resume-page" id="page-1">
+        <div class="page-ribbon">
+          <span class="shape-ribbon">Page 1</span>
+        </div>
+
+        <div class="section-block">
+          <div class="section-head flex">
+            <span class="shape-diamond-icon"></span>
+            <h2>Executive Summary</h2>
+          </div>
+          <p class="summary-text">
+            Results-driven Frontend Engineer with <strong>5+ years</strong> of expertise in building high-performance, accessible, and scalable web architectures. Specialized in modern JavaScript/TypeScript, React ecosystem, and design systems. Track record of improving web performance by up to <strong>45%</strong> and delivering pixel-perfect user interfaces for global products.
+          </p>
+        </div>
+
+        <!-- CSS Grid: Highlight Stats -->
+        <div class="grid grid-3 stats-grid">
+          <div class="stat-card">
+            <div class="stat-num">5+</div>
+            <div class="stat-label">Years of Experience</div>
+            <div class="shape-corner-accent"></div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">40+</div>
+            <div class="stat-label">Production Projects</div>
+            <div class="shape-corner-accent"></div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">99.9%</div>
+            <div class="stat-label">Uptime & Reliability</div>
+            <div class="shape-corner-accent"></div>
+          </div>
+        </div>
+
+        <!-- CSS Grid: Skills Categories -->
+        <div class="section-block">
+          <div class="section-head flex">
+            <span class="shape-diamond-icon"></span>
+            <h2>Technical Proficiencies</h2>
+          </div>
+
+          <div class="grid grid-2 skills-grid">
+            <div class="skill-category">
+              <h3>Frontend & UI</h3>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag">JavaScript (ESNext)</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">React / Next.js</span>
+                <span class="tag">Vue.js</span>
+                <span class="tag">CSS3 Grid / Flex</span>
+                <span class="tag">Tailwind / SASS</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <h3>Architecture & Backend</h3>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag">Node.js</span>
+                <span class="tag">REST & GraphQL APIs</span>
+                <span class="tag">State Management</span>
+                <span class="tag">SSR & SSG</span>
+                <span class="tag">Micro-frontends</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <h3>Testing & Tooling</h3>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag">Jest / Vitest</span>
+                <span class="tag">Cypress / Playwright</span>
+                <span class="tag">Vite & Webpack</span>
+                <span class="tag">Git & CI/CD</span>
+                <span class="tag">Docker</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <h3>Design & Performance</h3>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag">Design Systems</span>
+                <span class="tag">WCAG 2.1 AA</span>
+                <span class="tag">Core Web Vitals</span>
+                <span class="tag">Figma to Code</span>
+                <span class="tag">SEO Architecture</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 2: Experience & Work History -->
+      <section class="resume-page" id="page-2">
+        <div class="page-ribbon">
+          <span class="shape-ribbon">Page 2</span>
+        </div>
+
+        <div class="section-block">
+          <div class="section-head flex">
+            <span class="shape-diamond-icon"></span>
+            <h2>Professional Experience</h2>
+          </div>
+
+          <div class="timeline">
+            <!-- Job 1 -->
+            <article class="timeline-item flex">
+              <div class="timeline-marker flex flex-center">
+                <span class="shape-bullet"></span>
+              </div>
+              <div class="timeline-content">
+                <div class="flex flex-between timeline-head">
+                  <h3 class="role-title">Lead Frontend Engineer</h3>
+                  <span class="timeline-date">2023 — Present</span>
+                </div>
+                <div class="company-name">Apex Digital Labs &bull; San Francisco, CA</div>
+                <ul class="bullet-list">
+                  <li>Spearheaded redesign of core SaaS analytics dashboard, slashing initial load time by 71%.</li>
+                  <li>Architected a reusable component library used by 18 engineers across 4 cross-functional teams.</li>
+                  <li>Integrated real-time WebSocket telemetry with WebGL data visualization charts.</li>
+                </ul>
+                <div class="tag-list flex flex-wrap">
+                  <span class="tag-sm">Next.js</span>
+                  <span class="tag-sm">TypeScript</span>
+                  <span class="tag-sm">Tailwind</span>
+                  <span class="tag-sm">Turborepo</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Job 2 -->
+            <article class="timeline-item flex">
+              <div class="timeline-marker flex flex-center">
+                <span class="shape-bullet"></span>
+              </div>
+              <div class="timeline-content">
+                <div class="flex flex-between timeline-head">
+                  <h3 class="role-title">Senior UI/UX Developer</h3>
+                  <span class="timeline-date">2021 — 2023</span>
+                </div>
+                <div class="company-name">Vanguard Cloud Systems &bull; Austin, TX</div>
+                <ul class="bullet-list">
+                  <li>Engineered multi-tenant billing & provisioning interfaces processing $12M+ annual recurring revenue.</li>
+                  <li>Championed WCAG 2.1 AA accessibility compliance across the entire web application suite.</li>
+                  <li>Mentored 5 junior and mid-level engineers, running weekly architecture reviews and workshops.</li>
+                </ul>
+                <div class="tag-list flex flex-wrap">
+                  <span class="tag-sm">React</span>
+                  <span class="tag-sm">GraphQL</span>
+                  <span class="tag-sm">Storybook</span>
+                  <span class="tag-sm">Jest</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Job 3 -->
+            <article class="timeline-item flex">
+              <div class="timeline-marker flex flex-center">
+                <span class="shape-bullet"></span>
+              </div>
+              <div class="timeline-content">
+                <div class="flex flex-between timeline-head">
+                  <h3 class="role-title">Frontend Developer</h3>
+                  <span class="timeline-date">2019 — 2021</span>
+                </div>
+                <div class="company-name">Hyperion Interactive &bull; San Jose, CA</div>
+                <ul class="bullet-list">
+                  <li>Built responsive e-commerce web applications with localized checkout flows across 14 currencies.</li>
+                  <li>Automated end-to-end testing with Cypress, reducing regression bugs in production releases by 35%.</li>
+                </ul>
+                <div class="tag-list flex flex-wrap">
+                  <span class="tag-sm">Vue.js</span>
+                  <span class="tag-sm">Node.js</span>
+                  <span class="tag-sm">SCSS</span>
+                  <span class="tag-sm">Webpack</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 3: Featured Projects -->
+      <section class="resume-page" id="page-3">
+        <div class="page-ribbon">
+          <span class="shape-ribbon">Page 3</span>
+        </div>
+
+        <div class="section-block">
+          <div class="section-head flex">
+            <span class="shape-diamond-icon"></span>
+            <h2>Featured Projects</h2>
+          </div>
+
+          <!-- CSS Grid: Projects -->
+          <div class="grid grid-2 projects-grid">
+            <div class="project-card">
+              <div class="flex flex-between project-top">
+                <h3 class="project-title">Pulse Engine — Realtime Canvas</h3>
+                <span class="shape-pill-badge">Live</span>
+              </div>
+              <p class="project-desc">
+                High-performance collaborative flowcharting canvas capable of rendering 10,000+ interactive nodes at 60 FPS using HTML5 Canvas & Web Workers.
+              </p>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag-sm">TypeScript</span>
+                <span class="tag-sm">Canvas 2D</span>
+                <span class="tag-sm">WebSockets</span>
+              </div>
+              <div class="project-links flex">
+                <a href="#" class="link-btn">&rarr; Live Demo</a>
+                <a href="#" class="link-btn">&rarr; Source Code</a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="flex flex-between project-top">
+                <h3 class="project-title">Aura Design System</h3>
+                <span class="shape-pill-badge">OSS</span>
+              </div>
+              <p class="project-desc">
+                Accessible, token-driven component system with 45+ UI widgets, dark/light theme engine, and zero-dependency micro-bundle exports.
+              </p>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag-sm">React</span>
+                <span class="tag-sm">CSS Variables</span>
+                <span class="tag-sm">Storybook</span>
+              </div>
+              <div class="project-links flex">
+                <a href="#" class="link-btn">&rarr; Storybook Docs</a>
+                <a href="#" class="link-btn">&rarr; GitHub (1.4k ⭐)</a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="flex flex-between project-top">
+                <h3 class="project-title">HyperMetric SEO Engine</h3>
+                <span class="shape-pill-badge">SaaS</span>
+              </div>
+              <p class="project-desc">
+                Automated Core Web Vitals diagnostic platform giving automated PR recommendations for image compression and script deferral.
+              </p>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag-sm">Next.js</span>
+                <span class="tag-sm">Lighthouse API</span>
+                <span class="tag-sm">PostgreSQL</span>
+              </div>
+              <div class="project-links flex">
+                <a href="#" class="link-btn">&rarr; Case Study</a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="flex flex-between project-top">
+                <h3 class="project-title">Zenith Micro-State</h3>
+                <span class="shape-pill-badge">NPM</span>
+              </div>
+              <p class="project-desc">
+                Minimal reactive state manager under 800 bytes with fine-grained subscription signals and automatic dependency tracking.
+              </p>
+              <div class="tag-list flex flex-wrap">
+                <span class="tag-sm">Vanilla JS</span>
+                <span class="tag-sm">Proxy API</span>
+                <span class="tag-sm">Zero Deps</span>
+              </div>
+              <div class="project-links flex">
+                <a href="#" class="link-btn">&rarr; NPM Package</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 4: Education & Contact -->
+      <section class="resume-page" id="page-4">
+        <div class="page-ribbon">
+          <span class="shape-ribbon">Page 4</span>
+        </div>
+
+        <div class="grid grid-2 split-grid">
+          <!-- Left Col: Education & Certifications -->
+          <div class="section-block">
+            <div class="section-head flex">
+              <span class="shape-diamond-icon"></span>
+              <h2>Education</h2>
+            </div>
+            <div class="edu-card">
+              <div class="flex flex-between">
+                <h3 class="role-title">B.S. in Computer Science</h3>
+                <span class="timeline-date">2015 — 2019</span>
+              </div>
+              <div class="company-name">University of California, Berkeley</div>
+              <p class="edu-desc">Dean's Honors List &bull; Focus on Algorithms & Human-Computer Interaction.</p>
+            </div>
+
+            <div class="section-head flex" style="margin-top: 1.5rem;">
+              <span class="shape-diamond-icon"></span>
+              <h2>Certifications</h2>
+            </div>
+            <div class="cert-list">
+              <div class="cert-item flex flex-between">
+                <div>
+                  <strong>AWS Certified Developer</strong>
+                  <div class="cert-meta">Amazon Web Services</div>
+                </div>
+                <span class="tag-sm">2024</span>
+              </div>
+              <div class="cert-item flex flex-between">
+                <div>
+                  <strong>Meta Frontend Developer</strong>
+                  <div class="cert-meta">Meta / Coursera</div>
+                </div>
+                <span class="tag-sm">2023</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Col: Contact Details -->
+          <div class="section-block">
+            <div class="section-head flex">
+              <span class="shape-diamond-icon"></span>
+              <h2>Get in Touch</h2>
+            </div>
+            
+            <div class="contact-card">
+              <p class="contact-intro">Looking for a frontend specialist for your team or next project? Reach out directly:</p>
+              
+              <div class="contact-grid grid">
+                <a href="mailto:alex.carter@dev.io" class="contact-pill flex">
+                  <span class="shape-icon-box flex flex-center">&#9993;</span>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-val">alex.carter@dev.io</div>
+                  </div>
+                </a>
+
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="contact-pill flex">
+                  <span class="shape-icon-box flex flex-center">in</span>
+                  <div>
+                    <div class="contact-label">LinkedIn</div>
+                    <div class="contact-val">linkedin.com/in/alexcarter</div>
+                  </div>
+                </a>
+
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="contact-pill flex">
+                  <span class="shape-icon-box flex flex-center">&lt;/&gt;</span>
+                  <div>
+                    <div class="contact-label">GitHub</div>
+                    <div class="contact-val">github.com/alexcarter</div>
+                  </div>
+                </a>
+
+                <div class="contact-pill flex">
+                  <span class="shape-icon-box flex flex-center">&#9742;</span>
+                  <div>
+                    <div class="contact-label">Phone</div>
+                    <div class="contact-val">+1 (555) 234-5678</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Semantic Footer with Pure CSS Pagination Controls -->
+    <footer class="resume-footer flex flex-between">
+      <div class="footer-left flex">
+        <span class="page-indicator ind-1">Page 1 of 4</span>
+        <span class="page-indicator ind-2">Page 2 of 4</span>
+        <span class="page-indicator ind-3">Page 3 of 4</span>
+        <span class="page-indicator ind-4">Page 4 of 4</span>
+        <span class="page-indicator ind-all">All 4 Pages</span>
+        <span class="footer-sep">&bull;</span>
+        <span class="footer-hint">Click numbers or arrows to navigate</span>
+      </div>
+
+      <!-- Pure CSS Pagination Controls (Labels linked to radio inputs) -->
+      <nav class="pagination-nav flex flex-center" aria-label="Resume Page Navigation">
+        <!-- Prev Buttons for each state -->
+        <span class="nav-prev-box">
+          <span class="page-btn page-btn-disabled nav-prev-1">&larr; Prev</span>
+          <label for="p1" class="page-btn nav-prev-2">&larr; Prev</label>
+          <label for="p2" class="page-btn nav-prev-3">&larr; Prev</label>
+          <label for="p3" class="page-btn nav-prev-4">&larr; Prev</label>
+          <span class="page-btn page-btn-disabled nav-prev-all">&larr; Prev</span>
+        </span>
+        
+        <!-- Numbered Page Buttons -->
+        <div class="page-numbers flex">
+          <label for="p1" class="page-num-btn btn-p1">1</label>
+          <label for="p2" class="page-num-btn btn-p2">2</label>
+          <label for="p3" class="page-num-btn btn-p3">3</label>
+          <label for="p4" class="page-num-btn btn-p4">4</label>
+        </div>
+
+        <!-- Next Buttons for each state -->
+        <span class="nav-next-box">
+          <label for="p2" class="page-btn nav-next-1">Next &rarr;</label>
+          <label for="p3" class="page-btn nav-next-2">Next &rarr;</label>
+          <label for="p4" class="page-btn nav-next-3">Next &rarr;</label>
+          <span class="page-btn page-btn-disabled nav-next-4">Next &rarr;</span>
+          <span class="page-btn page-btn-disabled nav-next-all">Next &rarr;</span>
+        </span>
+      </nav>
+    </footer>
+
+  </div>
+
+</body>
+</html>
